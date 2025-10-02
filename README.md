@@ -2,7 +2,7 @@
 
 **Inventory Management System** is a modern and responsive desktop application built using **C# and .NET (Windows Forms)**. It helps businesses efficiently manage Products, Categories, Customers, Users, and Orders, with a flat, modern interface, side menus, drop-downs, and full CRUD functionality.
 
----
+
 
 ## 🚀 Key Features
 
@@ -18,7 +18,7 @@
 - 👤 Manage Users: Insert, Update, Delete  
 - 🛒 Manage Orders: Insert, Update, Delete  
 
----
+
 
 ## 🛠️ Technologies Used
 
@@ -27,7 +27,7 @@
 - **IDE:** Visual Studio  
 - **UI Design:** Flat modern forms, side menus, and panels  
 
----
+
 
 ## 📂 Project Structure
 
@@ -37,7 +37,7 @@
 - `Program.cs` – Entry point of the application  
 - `App.config` – Database connection configuration  
 
----
+
 
 ## 💻 How It Works
 
@@ -47,7 +47,7 @@
 4. **Dynamic UI:** Menus can be shown or hidden dynamically; child forms load inside the main panel.  
 5. **Database Interaction:** Uses **ADO.NET** to connect to SQL Server for inserting, updating, deleting, and fetching data.  
 
----
+
 
 ## 💻 How to Run Locally
 
